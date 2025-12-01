@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "vector.h": "c",
+        "unistd.h": "c",
+        "camera.h": "c",
+        "matrix.h": "c",
+        "transform.h": "c",
+        "stdio.h": "c",
+        "math.h": "c",
+        "config.h": "c",
+        "functions.h": "c",
+        "renderer.h": "c",
+        "limits": "c",
+        "conio.h": "c",
+        "mesh.h": "c",
+        "scene.h": "c",
+        "object3d.h": "c"
+    }
+}

@@ -1,0 +1,2 @@
+#define SCREEN_HEIGHT 35
+#define SCREEN_WIDTH 160
